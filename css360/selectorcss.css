@@ -1,0 +1,56 @@
+/* tag selector */
+h1{
+  color:pink; background-color:blue ;text-align:left ; font-family:Arial
+}
+/* class selector */
+.class1{
+  color:yellow; background-color:black ;text-align:right ; font-family:Arial
+}
+/* id selector */
+#h2{
+  color:white; background-color:black ;text-align:center ;
+}
+/* group selector */
+h3,h4{
+  background-color:green ;
+}
+/* universal selector */
+*{
+  background-color:violet ;
+}
+/* desendant selector */
+/* every h5 div inside get properties */
+div h5{
+   color:blue; background-color:yellow ;
+}
+div p{
+  background-color:red ;
+}
+/* child selector */
+/* only direct child h5 div get properties */
+div>h5{
+   color:blue; background-color:yellow ;
+}
+/* attribute selector */
+input[type="text"]{
+  color:yellow; background-color:black  ;
+}
+input[type="password"]{
+  color:yellow; background-color:blue  ;
+}
+img{
+  height:100px;
+} 
+.class2{
+  color: green;           
+  font-weight:bolder;
+}
+a{
+  color: red;           
+  text-decoration: none; 
+  font-weight: bold;     
+}
+
+
+
+

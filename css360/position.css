@@ -1,0 +1,44 @@
+
+*{
+  padding: 10px;
+  margin: 10px;
+}
+html{
+  height:200%;
+}
+h3{
+  color: aquamarine;
+}
+#static{
+border: 1px black dotted;
+background-color: black;
+}
+#static1,#static2,#static3{
+  background-color: pink;
+}
+
+/* #static1{
+  position:relative;
+  left:30px;
+  top:50px
+} */
+ /* #static1{
+  position:static;
+  left:30px;
+  top:50px
+} */
+ /* #static1{
+  position:absolute;
+  left:30px;
+  top:50px;
+} */
+ /* #static1{
+  position:fixed;
+  left:30px;
+  top:50px;
+} */
+ /* #static1{
+  position:sticky;
+  left:30px;
+  top:50px
+} */

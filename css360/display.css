@@ -1,0 +1,50 @@
+/* #display1{
+  display: block;
+  background-color: purple;
+  color: white;
+}
+#display2{
+  display: inline;
+  background-color: green;
+  color: white;
+} */
+ html{
+  border: 2px black double;
+  height:200%;
+ }
+ #total{
+  border: 2px black double;
+ }
+ *{
+  padding:20px;
+  margin: 20px;
+ } 
+ #first{
+  display:block;
+  background-color: purple;
+  color: white;
+ }
+ #second{
+  display:inline;
+  background-color: green;
+  color: white;
+ }
+ #third{
+  display:inline-block;
+  background-color: yellow;
+  color: black;
+  height:40px;
+ }
+.main{
+  display:flex;
+
+}
+.sub{
+  background-color: red;
+
+}
+
+#flex{
+  display: none;
+}
+
